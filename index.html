@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probador de Expresiones Regulares (RegEx)</title>
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Probador de Expresiones Regulares</h1>
+    <p class="subtitulo">Escribe en los campos y presiona validar para comprobar los patrones con JavaScript.</p>
+
+    <div id="area-pruebas">
+
+        <!-- Prueba 1: DUI -->
+        <div class="grupo-prueba">
+            <label for="inputDui">1. DUI (El Salvador - 8 dígitos, guion y 1 dígito):</label>
+            <span class="patron">Expresión: /^\d{8}-\d{1}$/</span>
+            <input type="text" id="inputDui" placeholder="Ej: 04589632-1">
+            <div id="msgDui" class="mensaje"></div>
+        </div>
+
+        <!-- Prueba 2: Correo Electrónico -->
+        <div class="grupo-prueba">
+            <label for="inputCorreo">2. Correo Electrónico:</label>
+            <span class="patron">Expresión: /^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$/</span>
+            <input type="text" id="inputCorreo" placeholder="Ej: usuario@dominio.com">
+            <div id="msgCorreo" class="mensaje"></div>
+        </div>
+
+        <!-- Prueba 3: Teléfono móvil -->
+        <div class="grupo-prueba">
+            <label for="inputTelefono">3. Teléfono (Inicia con 2, 6 o 7 y tiene 8 dígitos):</label>
+            <span class="patron">Expresión: /^[267]\d{3}-?\d{4}$/</span>
+            <input type="text" id="inputTelefono" placeholder="Ej: 7890-1234 o 78901234">
+            <div id="msgTelefono" class="mensaje"></div>
+        </div>
+
+        <!-- Prueba 4: Contraseña Segura -->
+        <div class="grupo-prueba">
+            <label for="inputPass">4. Contraseña (Mín. 8 caracteres, 1 mayúscula y 1 número):</label>
+            <span class="patron">Expresión: /^(?=.*[A-Z])(?=.*\d).{8,}$/</span>
+            <input type="text" id="inputPass" placeholder="Ej: Clave2026">
+            <div id="msgPass" class="mensaje"></div>
+        </div>
+
+        <button type="button" id="btnValidar">Probar Expresiones</button>
+    </div>
+</div>
+
+<!-- Enlace al archivo JavaScript -->
+<script src="js/funcion.js"></script>
+
+</body>
+</html>
